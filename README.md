@@ -53,21 +53,21 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Half wave rectifier without filter
 
-<img width="473" height="200" alt="Screenshot 2026-12-03 222523" src="https://github.com/user-attachments/assets/30ecb934-21ae-4839-bcca-3242626a3dd4" />
+<img width="1599" height="914" alt="image" src="https://github.com/user-attachments/assets/461e42f9-38d6-4564-bf6d-cb557fb1d906" />
 
 ### Half wave rectifier with filter
 
-<img width="487" height="236" alt="Screenshot 2026-12-03 222554" src="https://github.com/user-attachments/assets/80c62937-2feb-476a-890a-5a7e428bd1a9" />
-<img width="576" height="191" alt="Screenshot 2026-12-03 223629" src="https://github.com/user-attachments/assets/15330b55-933a-474a-a80b-e101051439a7" />
+<img width="1600" height="694" alt="image" src="https://github.com/user-attachments/assets/2471e447-dca3-4a5f-89d2-89e58a187666" />
+<img width="1600" height="498" alt="image" src="https://github.com/user-attachments/assets/29389e1d-709a-4090-8aa9-7def5cb78d2b" />
 
 ### Full wave bridge rectifier without filter
 
-<img width="467" height="210" alt="Screenshot 2026-12-03 222611" src="https://github.com/user-attachments/assets/642a4994-7d91-4caa-9584-db8c76f3faec" />
+<img width="1600" height="748" alt="image" src="https://github.com/user-attachments/assets/0f4c747e-9912-4eda-bdff-92ce96f68ac3" />
 
 ### Full wave bridge rectifier with filter
 
-<img width="450" height="225" alt="Screenshot 2026-12-03 222637" src="https://github.com/user-attachments/assets/7ec2cb69-5f09-49f7-b17f-5d21451d33f4" />
-<img width="517" height="205" alt="Screenshot 2026-12-03 223643" src="https://github.com/user-attachments/assets/fe02e6eb-7cd2-4d9f-a350-ddfcce27226a" />
+<img width="1600" height="720" alt="image" src="https://github.com/user-attachments/assets/aaded05b-8fd8-43f1-931c-ca47e7fb181f" />
+<img width="1599" height="707" alt="image" src="https://github.com/user-attachments/assets/ab0e87df-6d26-4ffc-bf33-b2e3378e0c51" />
 
 ## SIMULATION AND WAVEFORMS USING PROTEUS
 
